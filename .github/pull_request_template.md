@@ -1,0 +1,4 @@
+- [ ] One fix or feature
+- [ ] `Tests/run.sh` passes
+- [ ] Gesture change has a test that fails without the fix
+- [ ] No network code, no stored camera frames
